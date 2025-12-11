@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin
+Disallow: /env
+# Oops, we meant to block `.env`, but left a backup lying around...
